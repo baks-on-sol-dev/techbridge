@@ -16,7 +16,10 @@
       <a class="brand" href="#top" aria-label="TechBridge home">
         <img class="brand-logo" src="images/techbridge-logo.png" alt="">
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#programs">Programs</a>
         <a href="#internship">Internship</a>
@@ -121,6 +124,7 @@
             </div>
           </article>
         </div>
+        <a class="programs-detail-link" href="programs.html">See program details and skills <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
@@ -189,5 +193,7 @@
       <span>Bridging Learning to Real-World Experience</span>
     </div>
   </footer>
+  <script src="nav-scroll.js" defer></script>
+  <script src="mobile-nav.js" defer></script>
 </body>
 </html>
