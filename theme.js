@@ -19,7 +19,7 @@ const saveThemePreference = (theme) => {
 };
 
 const applyTheme = (theme) => {
-  const activeTheme = theme === "dark" ? "dark" : "light";
+  const activeTheme = theme === "light" || theme === "dark" ? theme : "dark";
   rootElement.dataset.theme = activeTheme;
 
   const themeColor = document.querySelector('meta[name="theme-color"]');
