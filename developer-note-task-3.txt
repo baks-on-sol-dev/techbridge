@@ -1,0 +1,4 @@
+I presented the eight internship tasks as an alternating timeline so interns can follow the sequence and see when each task is introduced.
+Each milestone includes its task number, official title, day, a short description, and a difficulty label to make the progression easy to scan.
+I learned how clear information hierarchy can make a multi-step learning journey easier to understand.
+The main challenge was fitting detailed task information into a responsive layout while keeping the TechBridge look consistent.
