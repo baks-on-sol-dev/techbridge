@@ -26,6 +26,6 @@ if (siteHeader && menuToggle && mainNav) {
   });
 
   window.addEventListener("resize", () => {
-    if (window.matchMedia("(min-width: 641px)").matches) setMenuOpen(false);
+    if (window.matchMedia("(min-width: 761px)").matches) setMenuOpen(false);
   });
 }

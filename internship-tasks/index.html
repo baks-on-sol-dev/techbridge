@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#f6f7f2">
   <meta name="description" content="Explore the eight practical projects in the TechBridge 30-day web development internship and see how your skills progress.">
   <title>Internship Tasks | TechBridge</title>
+  <script src="../theme.js"></script>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body class="tasks-page">
@@ -16,12 +17,18 @@
       <a class="brand" href="../index.html#top" aria-label="TechBridge home">
         <img class="brand-logo" src="../images/techbridge-logo.png" alt="">
       </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="../index.html#top">Home</a>
         <a href="../programs/">Programs</a>
         <a href="../index.html#internship">Internship</a>
         <a href="#journey" aria-current="page">Tasks</a>
         <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-text">Dark mode</span>
+        </button>
       </nav>
       <a class="button button-small button-dark header-apply" href="https://docs.google.com/forms/d/e/1FAIpQLScoEhKAAUHw0lB2lzI5oT4x_VPQNSY2XE8Hv71q0XZ7IS_3bA/closedform" target="_blank" rel="noopener noreferrer">Apply now <span aria-hidden="true">↗</span></a>
     </div>
@@ -187,5 +194,6 @@
       <span>Bridging Learning to Real-World Experience</span>
     </div>
   </footer>
+  <script src="../mobile-nav.js" defer></script>
 </body>
 </html>
